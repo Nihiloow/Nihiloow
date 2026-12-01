@@ -1,12 +1,12 @@
 <h1 align="center">🔥-- Nihiloow's GitHub --🔥</h1>
-<h3 align="center">My name is Nathan Vincente, an 18-year-old French Fullstack Developer student !</h3>
+<h3 align="center">My name is Nathan Vincente, an 19-year-old French Fullstack Developer student !</h3>
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=Nihiloow&label=Profile%20views&color=0e75b6&style=flat" alt="Nihiloow" /> </p>
 
 ##
 
 - 🔭 I’m currently working on **a video game**
 - 🌱 I’m learning **at Coda in Orléans.**
-- 🎯 Goals : **Finish my video game before 2026**
+- 🎯 Goals : **Finish the v1 of my game for 2028**
 - 📫 How to reach me **nathan.vincente.pro@gmail.com**
 - ⚡ Fun fact **I've won multiple Pokemon tournaments !**
 
