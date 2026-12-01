@@ -4,7 +4,7 @@
 
 ##
 
-- 🔭 I’m currently working on **a new version of this githunb...**
+- 🔭 I’m currently working on **a new version of this github...**
 - 🌱 I’m learning **at Coda in Orléans.**
 - 🎯 Goals : **Finish the v1 of my game for 2028**
 - 📫 How to reach me **nathan.vincente.pro@gmail.com**
